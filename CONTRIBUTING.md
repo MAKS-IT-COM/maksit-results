@@ -109,8 +109,8 @@ Orchestration lives in **`utils/`** (from [maksit-repoutils](https://git.maks-it
 
 - .NET SDK, PowerShell 7+, Git, GitHub CLI (`gh`)
 - Environment variables (JSON packs; names declared in `scriptSettings.json` as `repoUtilsSecretsShared` / `repoUtilsSecrets`):
-  - **`RepoUtilsSecretsShared`** — org-pack JSON (e.g. `NuGet` slot)
-  - **`RepoUtilsSecrets`** — slug-pack JSON (e.g. `GitClone` slot for GitHub releases)
+  - **`RepoUtilsSecretsShared`** - org-pack JSON (e.g. `NuGet` slot)
+  - **`RepoUtilsSecrets`** - slug-pack JSON (e.g. `GitClone` slot for GitHub releases)
 - Plugin settings such as `githubSecret` / `nugetSecret` name pack **slots**, not env var names.
 
 | Entry | Purpose |
