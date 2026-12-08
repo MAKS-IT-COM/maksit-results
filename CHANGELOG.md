@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.1.2] - 2026-12-08
+
+### Changed
+
+- Sync RepoUtils 2.0 catalog schema (secretProviders, registry catalogs, BGP subnet+hostOctet).
+
+
 ## [2.1.1] - 2026-12-05
 
 ### Changed
@@ -124,4 +131,5 @@ Template for new releases:
 ### Security
 - Security improvements
 -->
+
 
