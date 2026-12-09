@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.1.4] - 2026-12-09
+
+### Changed
+
+- Single version carrier layout; strip secondary Version stamps and keep Chart/.env placeholders.
+
+
 ## [2.1.3] - 2026-12-09
 
 ### Changed
@@ -138,6 +145,7 @@ Template for new releases:
 ### Security
 - Security improvements
 -->
+
 
 
 
