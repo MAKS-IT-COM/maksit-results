@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.1.5] - 2026-12-13
+
+### Changed
+
+- Bump MaksIT.Core 1.6.19 and Microsoft.Extensions/AspNetCore packages to clear NU1605 downgrades and GHSA-6527-9fp8-r4x6.
+
+
 ## [2.1.4] - 2026-12-09
 
 ### Changed
@@ -145,6 +152,7 @@ Template for new releases:
 ### Security
 - Security improvements
 -->
+
 
 
 
